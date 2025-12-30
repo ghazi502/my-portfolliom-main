@@ -1,5 +1,5 @@
-import Image from 'next/image';
-import styles from './ProjectCard.module.css';
+import Image from "next/image";
+import styles from "./ProjectCard.module.css";
 
 const ProjectCard = ({ title, description, imageUrl }) => {
   return (
